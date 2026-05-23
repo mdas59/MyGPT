@@ -1,0 +1,42 @@
+/* chat display */
+.all-chat {
+    width: 100%;
+    max-width: 700px;
+    flex: 1;
+    overflow-y: auto;
+    padding: 2rem 1rem;
+    margin-bottom: 2rem;
+}
+
+/* user message */
+.userMsg {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 0.9rem;
+    margin: 2.5rem 0;
+}
+
+/* assistant reply */
+.gptMsg {
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+/* user input */
+.userPrompt {
+    background-color: #323232;
+    padding: 10px 20px;
+    border-radius: 14px;
+    margin-left: auto;
+    max-width: 75%;
+    width: fit-content;
+}
+
+/* to implement border radius for code blocks in JS */
+.hljs {
+    border-radius: 14px !important;
+}
+
+pre {
+    white-space: pre-wrap;
+}
