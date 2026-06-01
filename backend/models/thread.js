@@ -27,7 +27,7 @@ const ThreadSchema = new mongoose.Schema(
     ],
   },
   {
-    // This is the options object for finding the most recently updated
+    // for finding the most recently updated
     timestamps: true,
   },
 );
